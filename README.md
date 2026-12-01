@@ -75,10 +75,6 @@ $ xdg-open docs/html/index.html
 ```
 
 Alternatively, the rendered HTML can be viewed interactively online at https://owd.semanticpad.com/coretech-firestorm/.
-Prior to the submission deadline, viewing the documentation requires HTTPS authentication with the credentials:
-
-* Username: `coretech`
-* Password: `coretech`
 
 ## Execution
 
